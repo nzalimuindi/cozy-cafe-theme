@@ -1,0 +1,5 @@
+{
+  "name": "cozy-cafe-theme",
+  "owner": { "name": "Cozy Café theme" },
+  "plugins": [{ "name": "cozy-cafe", "source": "./" }]
+}
